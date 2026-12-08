@@ -18,15 +18,15 @@ export const NotationModal: React.FC<Props> = ({ open, onClose }) => {
     },
     {
       id: makeBlockId('circulo', 'rojo', 'pequeno', 'fino'),
-      text: 'Círculo rojo, pequeño y fino',
+      text: 'Círculo rojo, pequeño y delgado',
     },
     {
       id: makeBlockId('rectangulo', 'amarillo', 'grande', 'fino'),
-      text: 'Rectángulo amarillo, grande y fino',
+      text: 'Rectángulo amarillo, grande y delgado',
     },
     {
       id: makeBlockId('rectangulo', 'amarillo', 'pequeno', 'fino'),
-      text: 'Rectángulo amarillo, pequeño y fino',
+      text: 'Rectángulo amarillo, pequeño y delgado',
     },
     {
       id: makeBlockId('circulo', 'rojo', 'grande', 'grueso'),
@@ -63,13 +63,19 @@ export const NotationModal: React.FC<Props> = ({ open, onClose }) => {
 
         <div className="p-5 space-y-4 text-sm text-slate-700">
           <p>
-            El conjunto completo consta de <strong>48 bloques</strong> definidos por cuatro atributos:
-            <strong> forma</strong> (cuadrado, rectángulo, triángulo, círculo), <strong>color</strong> (rojo, azul, amarillo),
-            <strong> tamaño</strong> (grande, pequeño) y <strong>grosor</strong> (grueso, fino).
+            El conjunto completo consta de <strong>48 bloques</strong> definidos por{' '}
+            <strong>4 descriptores</strong>, cada uno con sus respectivos{' '}
+            <strong>atributos</strong>:
           </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <li><strong>Forma (4 atributos):</strong> cuadrado, rectángulo, triángulo, círculo.</li>
+            <li><strong>Color (3 atributos):</strong> rojo, azul, amarillo.</li>
+            <li><strong>Tamaño (2 atributos):</strong> grande, pequeño.</li>
+            <li><strong>Grosor (2 atributos):</strong> grueso, delgado.</li>
+          </ul>
           <div className="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
             <p className="text-xs font-semibold text-amber-900 mb-2">
-              Convenio gráfico: el grosor se representa mediante un contorno negro grueso o fino:
+              Convenio gráfico: el descriptor <strong>grosor</strong> se representa mediante contorno negro grueso (atributo <em>grueso</em>) o línea fina (atributo <em>delgado</em>):
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {examples.map((ex) => {

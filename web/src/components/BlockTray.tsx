@@ -60,7 +60,7 @@ export const BlockTray: React.FC<BlockTrayProps> = ({
         <div>
           <h3 className="font-bold text-slate-800 text-sm">{title}</h3>
           <p className="text-xs text-slate-500">
-            Disponibles: <strong>{Math.max(0, remainingCount)}</strong> de {totalPoolSize} · Haz clic o arrastra una pieza al tablero
+            Disponibles: <strong>{Math.max(0, remainingCount)}</strong> de {totalPoolSize} · Filtra por los 4 descriptores y haz clic o arrastra una pieza al tablero
           </p>
         </div>
         <label className="inline-flex items-center gap-1.5 text-xs text-slate-600 cursor-pointer select-none">
@@ -117,7 +117,7 @@ export const BlockTray: React.FC<BlockTrayProps> = ({
         >
           <option value="all">Grosor: todos</option>
           <option value="grueso">Grueso</option>
-          <option value="fino">Fino</option>
+          <option value="fino">Delgado</option>
         </select>
       </div>
 

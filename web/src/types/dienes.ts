@@ -36,7 +36,7 @@ export const SIZE_LABELS: Record<Size, string> = {
 
 export const THICKNESS_LABELS: Record<Thickness, string> = {
   grueso: 'grueso',
-  fino: 'fino',
+  fino: 'delgado',
 };
 
 export function makeBlockId(

@@ -330,7 +330,7 @@ export function validateDiana(
   } else if (misplaced.length > 0) {
     const ex = misplaced[0];
     const b = getBlock(ex.blockId);
-    summary = `Hay ${misplaced.length} bloque(s) en zona incorrecta. P. ej., «${b ? describeBlock(b) : ex.blockId}» está en zona ${ex.placedZone} (${ex.expectedDiff} dif.), pero tiene ${ex.actualDiff} diferencia(s) con el bloque inicial (${ex.diffs.join(', ') || 'ninguna'}).`;
+    summary = `Hay ${misplaced.length} bloque(s) en zona incorrecta. P. ej., «${b ? describeBlock(b) : ex.blockId}» está en zona ${ex.placedZone} (${ex.expectedDiff} dif.), pero tiene ${ex.actualDiff} diferencia(s) con el bloque inicial (difiere en el/los descriptor/es: ${ex.diffs.join(', ') || 'ninguno'}).`;
   } else if (!isComplete) {
     summary = `Todos los bloques ubicados hasta ahora (${placedInZonesCount}/${expectedPlaced}) están en su zona correcta. Recuento actual: A=${counts.A}, B=${counts.B}, C=${counts.C}, D=${counts.D}.`;
   } else {
@@ -608,7 +608,7 @@ export function validateGrid85(
       ? `Faltan círculos por rellenar y además hay ${wrongCount} número(s) incorrecto(s) marcado(s) en rojo.`
       : 'Los 10 bloques están bien colocados. Completa los 25 círculos con el número de diferencias (1 a 4).';
   } else if (wrongCount > 0) {
-    summary = `Hay ${wrongCount} círculo(s) con un número incorrecto (marcados en rojo). Revísalos contando los atributos distintos.`;
+    summary = `Hay ${wrongCount} círculo(s) con un número incorrecto (marcados en rojo). Revísalos contando en cuántos descriptores (forma, color, tamaño y grosor) tienen atributos distintos.`;
   } else {
     summary = `¡Todos los 25 números son correctos! Valor máximo obtenido: ${computedMax} | Suma total: ${computedSum}.`;
   }
