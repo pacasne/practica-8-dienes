@@ -1,0 +1,10 @@
+# Dependencias y builds
+node_modules/
+web/node_modules/
+web/dist/
+solucionario/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.log
