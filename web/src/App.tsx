@@ -14,7 +14,7 @@ const TABS: Array<{ id: TabId; short: string; name: string }> = [
   { id: '8.1', short: 'Act. 8.1', name: 'Serpiente de diferencias' },
   { id: '8.2', short: 'Act. 8.2', name: 'Diagramas Arnold y Kothe' },
   { id: '8.3', short: 'Act. 8.3', name: 'Diana de diferencias' },
-  { id: '8.4', short: 'Act. 8.4 (7.4)', name: 'Cuadrícula 4×3' },
+  { id: '8.4', short: 'Act. 8.4', name: 'Cuadrícula 4×3' },
   { id: '8.5', short: 'Act. 8.5', name: 'Tapete 5×5' },
 ];
 

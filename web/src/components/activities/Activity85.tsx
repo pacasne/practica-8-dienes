@@ -237,7 +237,7 @@ export const Activity85: React.FC = () => {
 
       <div className="bg-blue-50/70 border border-blue-200 rounded-xl px-4 py-2.5 text-xs text-blue-950 flex flex-wrap items-center justify-between gap-2">
         <div>
-          <span className="font-bold">Actividad 8.5 (Figura 8.6a / 7.6a):</span> Coloca 5 bloques{' '}
+          <span className="font-bold">Actividad 8.5 (Figura 8.6a):</span> Coloca 5 bloques{' '}
           <strong>grandes</strong> en A–E y 5 bloques <strong>pequeños</strong> en a–e.{' '}
           {mode === 'manual'
             ? 'Introduce el número de diferencias (1 a 4) en cada uno de los 25 círculos y pulsa «Comprobar».'

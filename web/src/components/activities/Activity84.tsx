@@ -68,7 +68,7 @@ export const Activity84: React.FC = () => {
     const h = by + boardH + 22;
     let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
       <rect width="${w}" height="${h}" fill="#FFFFFF"/>
-      <text x="${w / 2}" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Práctica 8 · Actividad 8.4 (7.4 en el enunciado) — Apartado ${mode})</text>
+      <text x="${w / 2}" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Práctica 8 · Actividad 8.4 — Apartado ${mode})</text>
       <rect x="${bx}" y="${by}" width="${boardW}" height="${boardH}" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>`;
 
     for (let c = 1; c < 4; c++) {
@@ -185,7 +185,7 @@ export const Activity84: React.FC = () => {
 
       <div className="bg-blue-50/70 border border-blue-200 rounded-xl px-4 py-2.5 text-xs text-blue-950 flex flex-wrap items-center justify-between gap-2">
         <div>
-          <span className="font-bold">Actividad 8.4 (7.4 en el enunciado):</span> Coloca los 12
+          <span className="font-bold">Actividad 8.4:</span> Coloca los 12
           bloques pequeños y gruesos de modo que las <strong>flechas gruesas</strong> conecten
           bloques de distinto color y distinta forma (2 dif.)
           {mode === 'b' && (
