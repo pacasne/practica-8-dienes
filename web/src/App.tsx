@@ -47,7 +47,7 @@ export const App: React.FC = () => {
                 Práctica 8 · Los bloques lógicos de Dienes
               </h1>
               <p className="text-xs text-slate-500">
-                Didáctica de las Matemáticas (Grado en Educación Infantil) · Mesa manipulativa
+                Didáctica de las Matemáticas · Mesa manipulativa
               </p>
             </div>
           </div>
